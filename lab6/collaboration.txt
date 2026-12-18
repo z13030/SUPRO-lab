@@ -1,0 +1,4 @@
+Laboratory work 6
+Remote repository collaboration
+Created using GitHub Fork
+Changes proposed through Pull Request
